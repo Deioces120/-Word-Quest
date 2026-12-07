@@ -12,8 +12,8 @@
 
 ## دریافت بازی
 
-- اندروید: [دانلود واژه‌باز](%D9%88%D8%A7%DA%98%D9%87%20%D8%A8%D8%A7%D8%B2.apk)
-- ویندوز ۶۴ بیتی: [دانلود و اجرای بازی](Vavebaz.exe)
+- اندروید: [دانلود واژه‌باز](https://github.com/Deioces120/-Word-Quest/releases/download/v1/WordQuest.apk)
+- ویندوز ۶۴ بیتی: [دانلود و اجرای بازی](https://github.com/Deioces120/-Word-Quest/releases/download/v1/Vavebaz.exe)
 
 بازی برای بارگذاری کلمه‌ها و مراحل به اینترنت نیاز دارد. در ویندوز، ممکن است نصب Microsoft Edge WebView2 Runtime لازم باشد.
 
